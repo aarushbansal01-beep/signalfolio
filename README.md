@@ -1,5 +1,7 @@
 # Signalfolio
 
+[Open the live dashboard](https://signalfolio.streamlit.app/)
+
 Signalfolio is a local-first workspace for researching portfolios across 50 large-cap U.S. stocks. It combines historical prices and company fundamentals with machine-learning signals, portfolio optimization, and paper trading.
 
 ## What you can do
