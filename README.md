@@ -51,9 +51,7 @@ Use `--execute` to simulate orders from the CLI or `--ask-keys` to enter optiona
 | [src/](src/) | Data ingestion, features, classifiers, optimizer, backtest, and chat |
 | [data/](data/) | Bundled prices and fundamentals |
 | [notebooks/](notebooks/) | Research notebook |
-| [outputs/](outputs/) | Example charts from the original project |
+| [outputs/](outputs/) | Example research charts |
 | [cloud/](cloud/) | Serverless handlers and bot definitions |
 
 Signalfolio is for research and paper trading. Model estimates depend on the data and settings, and backtest returns describe a simulation.
-
-Based on [Dev-007-Dev/AI-Robo-Advisor](https://github.com/Dev-007-Dev/AI-Robo-Advisor).
